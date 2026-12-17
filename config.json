@@ -1,0 +1,11 @@
+{
+    "vocab_size": 20000,
+    "max_length": 200,
+    "embedding_dim": 64,
+    "rnn_units": 64,
+    "lstm_units": 64,
+    "classes": [
+        "Negative",
+        "Positive"
+    ]
+}
